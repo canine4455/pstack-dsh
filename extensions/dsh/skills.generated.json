@@ -2,9 +2,9 @@
   "generator": "tools/adapt.mjs",
   "adapter": "harness/dsh.md",
   "note": "Generated. Do not edit skills/ or agents/ by hand; run tools/adapt.mjs.",
-  "upstreamVersion": "0.15.46",
-  "upstreamDigest": "f216f274a06d149bdff54331062130a5d86918e569f834388ddaa84d278ae143",
-  "skillCount": 58,
+  "upstreamVersion": "0.15.51",
+  "upstreamDigest": "3fc8b74434863b08fc179679cf4d1234fc7d6b15411ff685a62e59ed8c735ca9",
+  "skillCount": 60,
   "skills": [
     {
       "name": "architect",
@@ -83,8 +83,12 @@
       "sha256": "55eb9b190017019ebec43f14c36009d342e956d63a7d2fba027274aa50ca1928"
     },
     {
+      "name": "no-prose",
+      "sha256": "2e62a8ae69c38feb035ff248aeacd6ba072d2643102d145e13986f43a0b49cba"
+    },
+    {
       "name": "poteto-help",
-      "sha256": "cb9390844209b31da6abbe877f9524a3a16ed31746ea245b41697824de6bac8c"
+      "sha256": "7370620b6f8019ce7f6c2b9c2bed8c53fea5a7b9b2d1d62da1d75f5822403cc4"
     },
     {
       "name": "poteto-mode",
@@ -195,6 +199,10 @@
       "sha256": "1658c7f1e8372993c1d385cadf7e5ffe623c3fa53c10485c0115792514432c50"
     },
     {
+      "name": "reframe",
+      "sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3"
+    },
+    {
       "name": "setup-pstack",
       "sha256": "2e9a340c4c71f7b1083da1a6e8b266323c8c5950d1d732347132fc562081feca"
     },
@@ -208,7 +216,7 @@
     },
     {
       "name": "statechart",
-      "sha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e"
+      "sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47"
     },
     {
       "name": "swarm",
